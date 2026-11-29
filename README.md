@@ -1,5 +1,10 @@
 # 闲鱼助手
 
+## 3.2.6
+
+[rootful](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.6/XianYuHelper_3.2.6_rootful.deb) · [rootless](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.6/XianYuHelper_3.2.6_rootless.deb) · [roothide](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.6/XianYuHelper_3.2.6_roothide.deb)
+
+
 闲鱼 iOS 插件。支持 iOS 14.0 以上。
 
 - 去除开屏和热启动广告，过滤搜索广告，隐藏「闲鱼回收」卡片。

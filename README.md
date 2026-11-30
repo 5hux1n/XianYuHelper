@@ -1,8 +1,8 @@
 # 闲鱼助手
 
-## 3.2.6
+## 3.2.7
 
-[rootful](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.6/XianYuHelper_3.2.6_rootful.deb) · [rootless](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.6/XianYuHelper_3.2.6_rootless.deb) · [roothide](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.6/XianYuHelper_3.2.6_roothide.deb)
+[rootful](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.7/XianYuHelper_3.2.7_rootful.deb) · [rootless](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.7/XianYuHelper_3.2.7_rootless.deb) · [roothide](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.7/XianYuHelper_3.2.7_roothide.deb)
 
 
 闲鱼 iOS 插件。支持 iOS 14.0 以上。
@@ -16,17 +16,17 @@
 
 ## 安装与下载
 
-当前版本：**3.2.5**，适用于 Rootless 和 RootHide。Rootful 继续提供 **3.2.4**。保留 [3.1.2+2](https://github.com/5hux1n/XianYuHelper/releases/tag/v3.1.2%2B2) 供降级选择。
+当前版本为 **3.2.7**，提供 Rootful、Rootless 和 RootHide 安装包。保留 [3.1.2+2](https://github.com/5hux1n/XianYuHelper/releases/tag/v3.1.2%2B2) 供降级选择。
 
 - [插件官网](https://xianyu.goforit.si)
-- [下载 3.2.5](https://github.com/5hux1n/XianYuHelper/releases/tag/v3.2.5)
+- [下载 3.2.7](https://github.com/5hux1n/XianYuHelper/releases/tag/v3.2.7)
 - 插件源：`https://apt.mjh.im`
 
 | 安装环境 | 下载 |
 |---|---|
-| Rootful（有根越狱） | [Rootful 3.2.4](https://xianyu.goforit.si/downloads/XianYuHelperRootful_3.2.4_arm64.deb) |
-| Rootless | [Rootless 3.2.5](https://xianyu.goforit.si/downloads/XianYuHelper_3.2.5_arm64.deb) |
-| RootHide | [RootHide 3.2.5](https://xianyu.goforit.si/downloads/XianYuHelper_3.2.5_arm64e.deb) |
+| Rootful（有根越狱） | [Rootful 3.2.7](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.7/XianYuHelper_3.2.7_rootful.deb) |
+| Rootless | [Rootless 3.2.7](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.7/XianYuHelper_3.2.7_rootless.deb) |
+| RootHide | [RootHide 3.2.7](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.7/XianYuHelper_3.2.7_roothide.deb) |
 
 按越狱环境选择安装包。RootHide 文件名中的 arm64e 表示安装方案，包内二进制为 arm64。巨魔注入使用 Rootless 包，由注入工具加载包内插件，无需单独下载 dylib。
 

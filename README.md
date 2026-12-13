@@ -1,10 +1,5 @@
 # 闲鱼助手
 
-## 3.2.7
-
-[rootful](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.7/XianYuHelper_3.2.7_rootful.deb) · [rootless](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.7/XianYuHelper_3.2.7_rootless.deb) · [roothide](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.7/XianYuHelper_3.2.7_roothide.deb)
-
-
 闲鱼 iOS 插件。支持 iOS 14.0 以上。
 
 - 去除开屏和热启动广告，过滤搜索广告，隐藏「闲鱼回收」卡片。
@@ -16,19 +11,19 @@
 
 ## 安装与下载
 
-当前版本为 **3.2.7**，提供 Rootful、Rootless 和 RootHide 安装包。保留 [3.1.2+2](https://github.com/5hux1n/XianYuHelper/releases/tag/v3.1.2%2B2) 供降级选择。
+当前版本：**3.3.1**，适用于 Rootful、Rootless 和 RootHide。历史版本可在插件源中选择。
 
-- [插件官网](https://xianyu.goforit.si)
-- [下载 3.2.7](https://github.com/5hux1n/XianYuHelper/releases/tag/v3.2.7)
+- [插件官网](https://xianyu.weiaifadian.com)
+- [下载 3.3.1](https://xianyu.weiaifadian.com/#download)
 - 插件源：`https://apt.mjh.im`
 
 | 安装环境 | 下载 |
 |---|---|
-| Rootful（有根越狱） | [Rootful 3.2.7](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.7/XianYuHelper_3.2.7_rootful.deb) |
-| Rootless | [Rootless 3.2.7](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.7/XianYuHelper_3.2.7_rootless.deb) |
-| RootHide | [RootHide 3.2.7](https://github.com/5hux1n/XianYuHelper/releases/download/v3.2.7/XianYuHelper_3.2.7_roothide.deb) |
+| Rootful（有根越狱） | [Rootful 3.3.1](https://xianyu.weiaifadian.com/downloads/闲鱼助手_3.3.1_rootful.deb) |
+| Rootless | [Rootless 3.3.1](https://xianyu.weiaifadian.com/downloads/闲鱼助手_3.3.1_rootless.deb) |
+| RootHide | [RootHide 3.3.1](https://xianyu.weiaifadian.com/downloads/闲鱼助手_3.3.1_roothide.deb) |
 
-按越狱环境选择安装包。RootHide 文件名中的 arm64e 表示安装方案，包内二进制为 arm64。巨魔注入使用 Rootless 包，由注入工具加载包内插件，无需单独下载 dylib。
+按越狱环境选择安装包，包内二进制为 arm64。巨魔注入使用 Rootless 包，由注入工具加载包内插件，无需单独下载 dylib。
 
 安装或更新后，彻底退出闲鱼再打开，在「我的」页顶部点击「助手」。首次邀请关注可以跳过，是否关注不影响插件功能。
 
@@ -40,10 +35,8 @@
 
 自动发货仍为实验功能，请先用低价值测试订单验证规则，不建议用于高价值商品。退款中及申请退款的订单不自动发货。
 
-## 3.2.5 更新
+## 3.3.1 更新
 
-- 新增闲鱼多开客户端支持。
-- 优化各类自动任务的独立调度。
-- 优化失败任务的重试间隔。
+- 优化自动发货逻辑和卡密发货功能。
 
 [完整更新日志](CHANGELOG.md) · [反馈入口](https://pingme.pm/xianyu)

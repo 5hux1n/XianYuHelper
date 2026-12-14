@@ -11,17 +11,17 @@
 
 ## 安装与下载
 
-当前版本：**3.3.2**，适用于 Rootful、Rootless 和 RootHide。历史版本可在插件源中选择。
+当前版本：**3.3.3**，适用于 Rootful、Rootless 和 RootHide。历史版本可在插件源中选择。
 
 - [插件官网](https://xianyu.weiaifadian.com)
-- [下载 3.3.2](https://xianyu.weiaifadian.com/#download)
+- [下载 3.3.3](https://xianyu.weiaifadian.com/#download)
 - 插件源：`https://apt.mjh.im`
 
 | 安装环境 | 下载 |
 |---|---|
-| Rootful（有根越狱） | [Rootful 3.3.2](https://xianyu.weiaifadian.com/downloads/闲鱼助手_3.3.2_rootful.deb) |
-| Rootless | [Rootless 3.3.2](https://xianyu.weiaifadian.com/downloads/闲鱼助手_3.3.2_rootless.deb) |
-| RootHide | [RootHide 3.3.2](https://xianyu.weiaifadian.com/downloads/闲鱼助手_3.3.2_roothide.deb) |
+| Rootful（有根越狱） | [Rootful 3.3.3](https://xianyu.weiaifadian.com/downloads/闲鱼助手_3.3.3_rootful.deb) |
+| Rootless | [Rootless 3.3.3](https://xianyu.weiaifadian.com/downloads/闲鱼助手_3.3.3_rootless.deb) |
+| RootHide | [RootHide 3.3.3](https://xianyu.weiaifadian.com/downloads/闲鱼助手_3.3.3_roothide.deb) |
 
 按越狱环境选择安装包，包内二进制为 arm64。巨魔注入使用 Rootless 包，由注入工具加载包内插件，无需单独下载 dylib。
 
@@ -35,8 +35,8 @@
 
 自动发货仍为实验功能，请先用低价值测试订单验证规则，不建议用于高价值商品。退款中及申请退款的订单不自动发货。
 
-## 3.3.2 更新
+## 3.3.3 更新
 
-- 优化开屏广告结束处理。
+- 优化自动发货买家会话查找，无需提前进入聊天页即可自动识别并补发发货后附加消息。
 
 [完整更新日志](CHANGELOG.md) · [反馈入口](https://pingme.pm/xianyu)
